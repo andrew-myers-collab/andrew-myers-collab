@@ -22,7 +22,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 |---|---|
 | ERP | Reports, integrations, and data extracts |
 | WMS | Warehouse flows, RF screens, and inventory logic |
-| EDI | 940, 943, 945, 946, and 947 maps and parsers |
+| EDI | 940, 945, 846, and 947 validators and parsers |
 | Data | SQL, pipelines, and reports |
 | AI | MCP servers, agent skills, and automation |
 

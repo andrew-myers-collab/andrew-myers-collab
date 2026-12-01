@@ -71,3 +71,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | usb-access-switch | Assistive tech | 🔧 In progress |
 | shipping-zone-analyzer | WMS | 📋 Queued |
 | warehouse-in-a-box | WMS | 📋 Queued |
+
+## 📫 Contact
+
+- LinkedIn: [andrew-d-myers](https://www.linkedin.com/in/andrew-d-myers/)

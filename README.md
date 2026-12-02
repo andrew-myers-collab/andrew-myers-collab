@@ -32,6 +32,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 |---|---|
 | [adaptive-grip-generator](https://github.com/andrew-myers-collab/adaptive-grip-generator) | ✅ Published |
 | [aging-in-place-checklist](https://github.com/andrew-myers-collab/aging-in-place-checklist) | ✅ Published |
+| [alarm-flood-analyzer](https://github.com/andrew-myers-collab/alarm-flood-analyzer) | ✅ Published |
 | [audit-trail-ledger](https://github.com/andrew-myers-collab/audit-trail-ledger) | ✅ Published |
 | [braille-label-generator](https://github.com/andrew-myers-collab/braille-label-generator) | ✅ Published |
 | [daily-living-aids](https://github.com/andrew-myers-collab/daily-living-aids) | ✅ Published |
@@ -45,10 +46,16 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [file-drop-watcher](https://github.com/andrew-myers-collab/file-drop-watcher) | ✅ Published |
 | [forecast-to-po-planner](https://github.com/andrew-myers-collab/forecast-to-po-planner) | ✅ Published |
 | [gs1-toolkit-rs](https://github.com/andrew-myers-collab/gs1-toolkit-rs) | ✅ Published |
+| [gudid-record-checker](https://github.com/andrew-myers-collab/gudid-record-checker) | ✅ Published |
 | [inventory-reconciler](https://github.com/andrew-myers-collab/inventory-reconciler) | ✅ Published |
+| [l5x-linter](https://github.com/andrew-myers-collab/l5x-linter) | ✅ Published |
+| [label-proof-checker](https://github.com/andrew-myers-collab/label-proof-checker) | ✅ Published |
 | [lakehouse-reference](https://github.com/andrew-myers-collab/lakehouse-reference) | ✅ Published |
+| [machine-event-bridge](https://github.com/andrew-myers-collab/machine-event-bridge) | ✅ Published |
 | [machine-log-toolkit](https://github.com/andrew-myers-collab/machine-log-toolkit) | ✅ Published |
 | [master-data-matcher](https://github.com/andrew-myers-collab/master-data-matcher) | ✅ Published |
+| [oee-calculator](https://github.com/andrew-myers-collab/oee-calculator) | ✅ Published |
+| [opcua-readonly-mcp](https://github.com/andrew-myers-collab/opcua-readonly-mcp) | ✅ Published |
 | [pallet-wave-estimator](https://github.com/andrew-myers-collab/pallet-wave-estimator) | ✅ Published |
 | [parametric-orthosis-demo](https://github.com/andrew-myers-collab/parametric-orthosis-demo) | ✅ Published |
 | [print-qa-gate](https://github.com/andrew-myers-collab/print-qa-gate) | ✅ Published |
@@ -56,21 +63,24 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [quality-event-tracker](https://github.com/andrew-myers-collab/quality-event-tracker) | ✅ Published |
 | [ramp-designer](https://github.com/andrew-myers-collab/ramp-designer) | ✅ Published |
 | [readonly-sql-mcp](https://github.com/andrew-myers-collab/readonly-sql-mcp) | ✅ Published |
+| [risk-file-linter](https://github.com/andrew-myers-collab/risk-file-linter) | ✅ Published |
+| [shipping-zone-analyzer](https://github.com/andrew-myers-collab/shipping-zone-analyzer) | ✅ Published |
 | [slotting-optimizer](https://github.com/andrew-myers-collab/slotting-optimizer) | ✅ Published |
 | [splint-generator](https://github.com/andrew-myers-collab/splint-generator) | ✅ Published |
 | [stl-inspect-cpp](https://github.com/andrew-myers-collab/stl-inspect-cpp) | ✅ Published |
 | [tactile-map-generator](https://github.com/andrew-myers-collab/tactile-map-generator) | ✅ Published |
 | [udi-label-checker](https://github.com/andrew-myers-collab/udi-label-checker) | ✅ Published |
 | [validation-kit](https://github.com/andrew-myers-collab/validation-kit) | ✅ Published |
+| [warehouse-in-a-box](https://github.com/andrew-myers-collab/warehouse-in-a-box) | ✅ Published |
 | [warranty-failure-analyzer](https://github.com/andrew-myers-collab/warranty-failure-analyzer) | ✅ Published |
 | [wheelchair-mount-generator](https://github.com/andrew-myers-collab/wheelchair-mount-generator) | ✅ Published |
 | [x12-edi-validator](https://github.com/andrew-myers-collab/x12-edi-validator) | ✅ Published |
 | usb-access-switch | 🔧 In progress |
-| shipping-zone-analyzer | 📋 Queued |
-| warehouse-in-a-box | 📋 Queued |
-| l5x-linter | 📋 Queued |
-| opcua-readonly-mcp | 📋 Queued |
-| machine-event-bridge | 📋 Queued |
+| calibration-due-tracker | 📋 Queued |
+| training-impact-tool | 📋 Queued |
+| part11-log-checker | 📋 Queued |
+| complaint-triage-helper | 📋 Queued |
+| epcis-dscsa-validator | 📋 Queued |
 
 ## 📫 Contact
 

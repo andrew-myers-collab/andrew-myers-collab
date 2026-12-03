@@ -31,15 +31,20 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | Project | Status |
 |---|---|
 | [abc-cycle-count-planner](https://github.com/andrew-myers-collab/abc-cycle-count-planner) | ✅ Published |
+| [abc-cycle-count-planner-rs](https://github.com/andrew-myers-collab/abc-cycle-count-planner-rs) | ✅ Published |
 | [adaptive-grip-generator](https://github.com/andrew-myers-collab/adaptive-grip-generator) | ✅ Published |
 | [aging-in-place-checklist](https://github.com/andrew-myers-collab/aging-in-place-checklist) | ✅ Published |
 | [alarm-flood-analyzer](https://github.com/andrew-myers-collab/alarm-flood-analyzer) | ✅ Published |
+| [alarm-flood-analyzer-go](https://github.com/andrew-myers-collab/alarm-flood-analyzer-go) | ✅ Published |
 | [asn-three-way-match](https://github.com/andrew-myers-collab/asn-three-way-match) | ✅ Published |
+| [asn-three-way-match-jsonata](https://github.com/andrew-myers-collab/asn-three-way-match-jsonata) | ✅ Published |
 | [audit-trail-ledger](https://github.com/andrew-myers-collab/audit-trail-ledger) | ✅ Published |
 | [braille-label-generator](https://github.com/andrew-myers-collab/braille-label-generator) | ✅ Published |
 | [calibration-due-tracker](https://github.com/andrew-myers-collab/calibration-due-tracker) | ✅ Published |
+| [calibration-due-tracker-graphql](https://github.com/andrew-myers-collab/calibration-due-tracker-graphql) | ✅ Published |
 | [capstone-compose](https://github.com/andrew-myers-collab/capstone-compose) | ✅ Published |
 | [clinic-supply-expiry-tracker](https://github.com/andrew-myers-collab/clinic-supply-expiry-tracker) | ✅ Published |
+| [clinic-supply-expiry-tracker-graphql](https://github.com/andrew-myers-collab/clinic-supply-expiry-tracker-graphql) | ✅ Published |
 | [complaint-triage-helper](https://github.com/andrew-myers-collab/complaint-triage-helper) | ✅ Published |
 | [daily-living-aids](https://github.com/andrew-myers-collab/daily-living-aids) | ✅ Published |
 | [doc-control-linter](https://github.com/andrew-myers-collab/doc-control-linter) | ✅ Published |
@@ -55,6 +60,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [foodbank-truck-estimator](https://github.com/andrew-myers-collab/foodbank-truck-estimator) | ✅ Published |
 | [foodbank-wms-lite](https://github.com/andrew-myers-collab/foodbank-wms-lite) | ✅ Published |
 | [forecast-to-po-planner](https://github.com/andrew-myers-collab/forecast-to-po-planner) | ✅ Published |
+| [forecast-to-po-planner-go](https://github.com/andrew-myers-collab/forecast-to-po-planner-go) | ✅ Published |
 | [generator-sizing-calculator](https://github.com/andrew-myers-collab/generator-sizing-calculator) | ✅ Published |
 | [gs1-toolkit-rs](https://github.com/andrew-myers-collab/gs1-toolkit-rs) | ✅ Published |
 | [gudid-record-checker](https://github.com/andrew-myers-collab/gudid-record-checker) | ✅ Published |
@@ -70,10 +76,12 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [master-data-matcher](https://github.com/andrew-myers-collab/master-data-matcher) | ✅ Published |
 | [nonprofit-policy-control](https://github.com/andrew-myers-collab/nonprofit-policy-control) | ✅ Published |
 | [oee-calculator](https://github.com/andrew-myers-collab/oee-calculator) | ✅ Published |
+| [oee-calculator-jsonata](https://github.com/andrew-myers-collab/oee-calculator-jsonata) | ✅ Published |
 | [opcua-readonly-mcp](https://github.com/andrew-myers-collab/opcua-readonly-mcp) | ✅ Published |
 | [pallet-wave-estimator](https://github.com/andrew-myers-collab/pallet-wave-estimator) | ✅ Published |
 | [parametric-orthosis-demo](https://github.com/andrew-myers-collab/parametric-orthosis-demo) | ✅ Published |
 | [parcel-ltl-decider](https://github.com/andrew-myers-collab/parcel-ltl-decider) | ✅ Published |
+| [parcel-ltl-decider-rs](https://github.com/andrew-myers-collab/parcel-ltl-decider-rs) | ✅ Published |
 | [part11-log-checker](https://github.com/andrew-myers-collab/part11-log-checker) | ✅ Published |
 | [print-qa-gate](https://github.com/andrew-myers-collab/print-qa-gate) | ✅ Published |
 | [process-map-extractor](https://github.com/andrew-myers-collab/process-map-extractor) | ✅ Published |

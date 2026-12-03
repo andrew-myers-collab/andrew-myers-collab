@@ -82,6 +82,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [readonly-sql-mcp](https://github.com/andrew-myers-collab/readonly-sql-mcp) | ✅ Published |
 | [recall-matcher](https://github.com/andrew-myers-collab/recall-matcher) | ✅ Published |
 | [risk-file-linter](https://github.com/andrew-myers-collab/risk-file-linter) | ✅ Published |
+| [scam-message-checker](https://github.com/andrew-myers-collab/scam-message-checker) | ✅ Published |
 | [shipping-zone-analyzer](https://github.com/andrew-myers-collab/shipping-zone-analyzer) | ✅ Published |
 | [slotting-optimizer](https://github.com/andrew-myers-collab/slotting-optimizer) | ✅ Published |
 | [splint-generator](https://github.com/andrew-myers-collab/splint-generator) | ✅ Published |
@@ -96,7 +97,6 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [wheelchair-mount-generator](https://github.com/andrew-myers-collab/wheelchair-mount-generator) | ✅ Published |
 | [x12-edi-validator](https://github.com/andrew-myers-collab/x12-edi-validator) | ✅ Published |
 | emg-muscle-switch | 🔧 In progress |
-| scam-message-checker | 🔧 In progress |
 | switch-adapted-toys-guide | 🔧 In progress |
 | tremor-spoon-prototype | 🔧 In progress |
 | usb-access-switch | 🔧 In progress |

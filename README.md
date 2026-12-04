@@ -43,29 +43,36 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [calibration-due-tracker](https://github.com/andrew-myers-collab/calibration-due-tracker) | ✅ Published |
 | [calibration-due-tracker-graphql](https://github.com/andrew-myers-collab/calibration-due-tracker-graphql) | ✅ Published |
 | [capstone-compose](https://github.com/andrew-myers-collab/capstone-compose) | ✅ Published |
+| [changeover-analyzer](https://github.com/andrew-myers-collab/changeover-analyzer) | ✅ Published |
 | [clinic-supply-expiry-tracker](https://github.com/andrew-myers-collab/clinic-supply-expiry-tracker) | ✅ Published |
 | [clinic-supply-expiry-tracker-graphql](https://github.com/andrew-myers-collab/clinic-supply-expiry-tracker-graphql) | ✅ Published |
+| [co-monitor](https://github.com/andrew-myers-collab/co-monitor) | ✅ Published |
 | [complaint-triage-helper](https://github.com/andrew-myers-collab/complaint-triage-helper) | ✅ Published |
 | [daily-living-aids](https://github.com/andrew-myers-collab/daily-living-aids) | ✅ Published |
 | [doc-control-linter](https://github.com/andrew-myers-collab/doc-control-linter) | ✅ Published |
 | [doc-vault-pipeline](https://github.com/andrew-myers-collab/doc-vault-pipeline) | ✅ Published |
 | [dxf-profile-auditor](https://github.com/andrew-myers-collab/dxf-profile-auditor) | ✅ Published |
 | [edi-mcp-server](https://github.com/andrew-myers-collab/edi-mcp-server) | ✅ Published |
+| [emg-muscle-switch](https://github.com/andrew-myers-collab/emg-muscle-switch) | ✅ Published |
 | [epcis-dscsa-validator](https://github.com/andrew-myers-collab/epcis-dscsa-validator) | ✅ Published |
 | [erp-data-dictionary-skill](https://github.com/andrew-myers-collab/erp-data-dictionary-skill) | ✅ Published |
 | [erp-data-quality-scorecard](https://github.com/andrew-myers-collab/erp-data-quality-scorecard) | ✅ Published |
 | [event-relay-go](https://github.com/andrew-myers-collab/event-relay-go) | ✅ Published |
 | [family-document-vault](https://github.com/andrew-myers-collab/family-document-vault) | ✅ Published |
 | [file-drop-watcher](https://github.com/andrew-myers-collab/file-drop-watcher) | ✅ Published |
+| [flood-sensor-network](https://github.com/andrew-myers-collab/flood-sensor-network) | ✅ Published |
 | [foodbank-truck-estimator](https://github.com/andrew-myers-collab/foodbank-truck-estimator) | ✅ Published |
 | [foodbank-wms-lite](https://github.com/andrew-myers-collab/foodbank-wms-lite) | ✅ Published |
 | [forecast-to-po-planner](https://github.com/andrew-myers-collab/forecast-to-po-planner) | ✅ Published |
 | [forecast-to-po-planner-go](https://github.com/andrew-myers-collab/forecast-to-po-planner-go) | ✅ Published |
+| [gage-rr-calculator](https://github.com/andrew-myers-collab/gage-rr-calculator) | ✅ Published |
 | [generator-sizing-calculator](https://github.com/andrew-myers-collab/generator-sizing-calculator) | ✅ Published |
 | [gs1-toolkit-rs](https://github.com/andrew-myers-collab/gs1-toolkit-rs) | ✅ Published |
 | [gudid-record-checker](https://github.com/andrew-myers-collab/gudid-record-checker) | ✅ Published |
 | [hygiene-bank-inventory](https://github.com/andrew-myers-collab/hygiene-bank-inventory) | ✅ Published |
+| [industrial-maintenance-course](https://github.com/andrew-myers-collab/industrial-maintenance-course) | ✅ Published |
 | [inventory-reconciler](https://github.com/andrew-myers-collab/inventory-reconciler) | ✅ Published |
+| [l5x-diff](https://github.com/andrew-myers-collab/l5x-diff) | ✅ Published |
 | [l5x-linter](https://github.com/andrew-myers-collab/l5x-linter) | ✅ Published |
 | [label-proof-checker](https://github.com/andrew-myers-collab/label-proof-checker) | ✅ Published |
 | [lakehouse-reference](https://github.com/andrew-myers-collab/lakehouse-reference) | ✅ Published |
@@ -74,55 +81,73 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [machine-event-bridge](https://github.com/andrew-myers-collab/machine-event-bridge) | ✅ Published |
 | [machine-log-toolkit](https://github.com/andrew-myers-collab/machine-log-toolkit) | ✅ Published |
 | [master-data-matcher](https://github.com/andrew-myers-collab/master-data-matcher) | ✅ Published |
+| [mesh-radio-kits](https://github.com/andrew-myers-collab/mesh-radio-kits) | ✅ Published |
 | [nonprofit-policy-control](https://github.com/andrew-myers-collab/nonprofit-policy-control) | ✅ Published |
 | [oee-calculator](https://github.com/andrew-myers-collab/oee-calculator) | ✅ Published |
 | [oee-calculator-jsonata](https://github.com/andrew-myers-collab/oee-calculator-jsonata) | ✅ Published |
 | [opcua-readonly-mcp](https://github.com/andrew-myers-collab/opcua-readonly-mcp) | ✅ Published |
+| [outage-registry](https://github.com/andrew-myers-collab/outage-registry) | ✅ Published |
 | [pallet-wave-estimator](https://github.com/andrew-myers-collab/pallet-wave-estimator) | ✅ Published |
 | [parametric-orthosis-demo](https://github.com/andrew-myers-collab/parametric-orthosis-demo) | ✅ Published |
 | [parcel-ltl-decider](https://github.com/andrew-myers-collab/parcel-ltl-decider) | ✅ Published |
 | [parcel-ltl-decider-rs](https://github.com/andrew-myers-collab/parcel-ltl-decider-rs) | ✅ Published |
 | [part11-log-checker](https://github.com/andrew-myers-collab/part11-log-checker) | ✅ Published |
+| [plc-trainer-kit](https://github.com/andrew-myers-collab/plc-trainer-kit) | ✅ Published |
+| [pm-schedule-leveler](https://github.com/andrew-myers-collab/pm-schedule-leveler) | ✅ Published |
 | [print-qa-gate](https://github.com/andrew-myers-collab/print-qa-gate) | ✅ Published |
+| [private-fall-detector](https://github.com/andrew-myers-collab/private-fall-detector) | ✅ Published |
 | [process-map-extractor](https://github.com/andrew-myers-collab/process-map-extractor) | ✅ Published |
 | [quality-event-tracker](https://github.com/andrew-myers-collab/quality-event-tracker) | ✅ Published |
 | [ramp-designer](https://github.com/andrew-myers-collab/ramp-designer) | ✅ Published |
 | [readonly-sql-mcp](https://github.com/andrew-myers-collab/readonly-sql-mcp) | ✅ Published |
 | [recall-matcher](https://github.com/andrew-myers-collab/recall-matcher) | ✅ Published |
+| [repair-cafe-guides](https://github.com/andrew-myers-collab/repair-cafe-guides) | ✅ Published |
 | [risk-file-linter](https://github.com/andrew-myers-collab/risk-file-linter) | ✅ Published |
+| [sampling-plan-calculator](https://github.com/andrew-myers-collab/sampling-plan-calculator) | ✅ Published |
 | [scam-message-checker](https://github.com/andrew-myers-collab/scam-message-checker) | ✅ Published |
 | [shipping-zone-analyzer](https://github.com/andrew-myers-collab/shipping-zone-analyzer) | ✅ Published |
 | [slotting-optimizer](https://github.com/andrew-myers-collab/slotting-optimizer) | ✅ Published |
+| [smoke-alarm-alert](https://github.com/andrew-myers-collab/smoke-alarm-alert) | ✅ Published |
+| [sound-to-light-alert](https://github.com/andrew-myers-collab/sound-to-light-alert) | ✅ Published |
 | [splint-generator](https://github.com/andrew-myers-collab/splint-generator) | ✅ Published |
 | [stl-inspect-cpp](https://github.com/andrew-myers-collab/stl-inspect-cpp) | ✅ Published |
+| [switch-adapted-toys-guide](https://github.com/andrew-myers-collab/switch-adapted-toys-guide) | ✅ Published |
 | [tactile-map-generator](https://github.com/andrew-myers-collab/tactile-map-generator) | ✅ Published |
+| [torque-trace-checker](https://github.com/andrew-myers-collab/torque-trace-checker) | ✅ Published |
 | [training-impact-tool](https://github.com/andrew-myers-collab/training-impact-tool) | ✅ Published |
+| [tremor-spoon-prototype](https://github.com/andrew-myers-collab/tremor-spoon-prototype) | ✅ Published |
 | [udi-label-checker](https://github.com/andrew-myers-collab/udi-label-checker) | ✅ Published |
+| [usb-access-switch](https://github.com/andrew-myers-collab/usb-access-switch) | ✅ Published |
 | [validation-kit](https://github.com/andrew-myers-collab/validation-kit) | ✅ Published |
 | [volunteer-shift-scheduler](https://github.com/andrew-myers-collab/volunteer-shift-scheduler) | ✅ Published |
 | [warehouse-in-a-box](https://github.com/andrew-myers-collab/warehouse-in-a-box) | ✅ Published |
 | [warranty-failure-analyzer](https://github.com/andrew-myers-collab/warranty-failure-analyzer) | ✅ Published |
+| [weibull-reliability-kit](https://github.com/andrew-myers-collab/weibull-reliability-kit) | ✅ Published |
 | [wheelchair-mount-generator](https://github.com/andrew-myers-collab/wheelchair-mount-generator) | ✅ Published |
 | [x12-edi-validator](https://github.com/andrew-myers-collab/x12-edi-validator) | ✅ Published |
-| co-monitor | 🔧 In progress |
-| emg-muscle-switch | 🔧 In progress |
-| flood-sensor-network | 🔧 In progress |
-| industrial-maintenance-course | 🔧 In progress |
-| mesh-radio-kits | 🔧 In progress |
-| outage-registry | 🔧 In progress |
-| plc-trainer-kit | 🔧 In progress |
-| private-fall-detector | 🔧 In progress |
-| repair-cafe-guides | 🔧 In progress |
-| smoke-alarm-alert | 🔧 In progress |
-| sound-to-light-alert | 🔧 In progress |
-| switch-adapted-toys-guide | 🔧 In progress |
-| tremor-spoon-prototype | 🔧 In progress |
-| usb-access-switch | 🔧 In progress |
-| gage-rr-calculator | 📋 Queued |
-| changeover-analyzer | 📋 Queued |
-| pm-schedule-leveler | 📋 Queued |
-| weibull-reliability-kit | 📋 Queued |
-| gcode-safety-linter | 📋 Queued |
+| bom-compare | 🔧 In progress |
+| color-code-reader | 🔧 In progress |
+| door-force-calculator | 🔧 In progress |
+| fdm-gcode-analyzer | 🔧 In progress |
+| gcode-safety-linter | 🔧 In progress |
+| gesture-recognition-kit | 🔧 In progress |
+| hinge-bushing-generator | 🔧 In progress |
+| laser-melt-calculator | 🔧 In progress |
+| mark-recapture-estimator | 🔧 In progress |
+| marlin-config-diff | 🔧 In progress |
+| morse-board | 🔧 In progress |
+| plantar-pressure-viewer | 🔧 In progress |
+| sound-direction-haptics | 🔧 In progress |
+| sparkplug-decoder | 🔧 In progress |
+| state-machine-trainer | 🔧 In progress |
+| usability-test-kit | 🔧 In progress |
+| wheelchair-one-hand-coupler | 🔧 In progress |
+| yurt-lattice-calculator | 🔧 In progress |
+| change-impact-matrix | 📋 Queued |
+| batch-record-reviewer | 📋 Queued |
+| complaint-trend-signals | 📋 Queued |
+| shelf-life-estimator | 📋 Queued |
+| lot-genealogy-tracer | 📋 Queued |
 
 ## 📫 Contact
 

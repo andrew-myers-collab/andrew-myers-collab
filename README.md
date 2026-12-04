@@ -104,7 +104,17 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [warranty-failure-analyzer](https://github.com/andrew-myers-collab/warranty-failure-analyzer) | ✅ Published |
 | [wheelchair-mount-generator](https://github.com/andrew-myers-collab/wheelchair-mount-generator) | ✅ Published |
 | [x12-edi-validator](https://github.com/andrew-myers-collab/x12-edi-validator) | ✅ Published |
+| co-monitor | 🔧 In progress |
 | emg-muscle-switch | 🔧 In progress |
+| flood-sensor-network | 🔧 In progress |
+| industrial-maintenance-course | 🔧 In progress |
+| mesh-radio-kits | 🔧 In progress |
+| outage-registry | 🔧 In progress |
+| plc-trainer-kit | 🔧 In progress |
+| private-fall-detector | 🔧 In progress |
+| repair-cafe-guides | 🔧 In progress |
+| smoke-alarm-alert | 🔧 In progress |
+| sound-to-light-alert | 🔧 In progress |
 | switch-adapted-toys-guide | 🔧 In progress |
 | tremor-spoon-prototype | 🔧 In progress |
 | usb-access-switch | 🔧 In progress |

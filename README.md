@@ -84,9 +84,11 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [label-proof-checker](https://github.com/andrew-myers-collab/label-proof-checker) | ✅ Published |
 | [lakehouse-reference](https://github.com/andrew-myers-collab/lakehouse-reference) | ✅ Published |
 | [laptop-refurbish-tracker](https://github.com/andrew-myers-collab/laptop-refurbish-tracker) | ✅ Published |
+| [laser-melt-calculator](https://github.com/andrew-myers-collab/laser-melt-calculator) | ✅ Published |
 | [loan-closet-tracker](https://github.com/andrew-myers-collab/loan-closet-tracker) | ✅ Published |
 | [machine-event-bridge](https://github.com/andrew-myers-collab/machine-event-bridge) | ✅ Published |
 | [machine-log-toolkit](https://github.com/andrew-myers-collab/machine-log-toolkit) | ✅ Published |
+| [mark-recapture-estimator](https://github.com/andrew-myers-collab/mark-recapture-estimator) | ✅ Published |
 | [marlin-config-diff](https://github.com/andrew-myers-collab/marlin-config-diff) | ✅ Published |
 | [master-data-matcher](https://github.com/andrew-myers-collab/master-data-matcher) | ✅ Published |
 | [mesh-radio-kits](https://github.com/andrew-myers-collab/mesh-radio-kits) | ✅ Published |
@@ -122,6 +124,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [sound-to-light-alert](https://github.com/andrew-myers-collab/sound-to-light-alert) | ✅ Published |
 | [sparkplug-decoder](https://github.com/andrew-myers-collab/sparkplug-decoder) | ✅ Published |
 | [splint-generator](https://github.com/andrew-myers-collab/splint-generator) | ✅ Published |
+| [state-machine-trainer](https://github.com/andrew-myers-collab/state-machine-trainer) | ✅ Published |
 | [stl-inspect-cpp](https://github.com/andrew-myers-collab/stl-inspect-cpp) | ✅ Published |
 | [switch-adapted-toys-guide](https://github.com/andrew-myers-collab/switch-adapted-toys-guide) | ✅ Published |
 | [tactile-map-generator](https://github.com/andrew-myers-collab/tactile-map-generator) | ✅ Published |
@@ -129,6 +132,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [training-impact-tool](https://github.com/andrew-myers-collab/training-impact-tool) | ✅ Published |
 | [tremor-spoon-prototype](https://github.com/andrew-myers-collab/tremor-spoon-prototype) | ✅ Published |
 | [udi-label-checker](https://github.com/andrew-myers-collab/udi-label-checker) | ✅ Published |
+| [usability-test-kit](https://github.com/andrew-myers-collab/usability-test-kit) | ✅ Published |
 | [usb-access-switch](https://github.com/andrew-myers-collab/usb-access-switch) | ✅ Published |
 | [validation-kit](https://github.com/andrew-myers-collab/validation-kit) | ✅ Published |
 | [volunteer-shift-scheduler](https://github.com/andrew-myers-collab/volunteer-shift-scheduler) | ✅ Published |
@@ -138,11 +142,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [wheelchair-mount-generator](https://github.com/andrew-myers-collab/wheelchair-mount-generator) | ✅ Published |
 | [wheelchair-one-hand-coupler](https://github.com/andrew-myers-collab/wheelchair-one-hand-coupler) | ✅ Published |
 | [x12-edi-validator](https://github.com/andrew-myers-collab/x12-edi-validator) | ✅ Published |
-| laser-melt-calculator | 🔧 In progress |
-| mark-recapture-estimator | 🔧 In progress |
-| state-machine-trainer | 🔧 In progress |
-| usability-test-kit | 🔧 In progress |
-| yurt-lattice-calculator | 🔧 In progress |
+| [yurt-lattice-calculator](https://github.com/andrew-myers-collab/yurt-lattice-calculator) | ✅ Published |
 | change-impact-matrix | 📋 Queued |
 | batch-record-reviewer | 📋 Queued |
 | complaint-trend-signals | 📋 Queued |

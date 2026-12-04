@@ -48,10 +48,12 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [clinic-supply-expiry-tracker](https://github.com/andrew-myers-collab/clinic-supply-expiry-tracker) | ✅ Published |
 | [clinic-supply-expiry-tracker-graphql](https://github.com/andrew-myers-collab/clinic-supply-expiry-tracker-graphql) | ✅ Published |
 | [co-monitor](https://github.com/andrew-myers-collab/co-monitor) | ✅ Published |
+| [color-code-reader](https://github.com/andrew-myers-collab/color-code-reader) | ✅ Published |
 | [complaint-triage-helper](https://github.com/andrew-myers-collab/complaint-triage-helper) | ✅ Published |
 | [daily-living-aids](https://github.com/andrew-myers-collab/daily-living-aids) | ✅ Published |
 | [doc-control-linter](https://github.com/andrew-myers-collab/doc-control-linter) | ✅ Published |
 | [doc-vault-pipeline](https://github.com/andrew-myers-collab/doc-vault-pipeline) | ✅ Published |
+| [door-force-calculator](https://github.com/andrew-myers-collab/door-force-calculator) | ✅ Published |
 | [dxf-profile-auditor](https://github.com/andrew-myers-collab/dxf-profile-auditor) | ✅ Published |
 | [edi-mcp-server](https://github.com/andrew-myers-collab/edi-mcp-server) | ✅ Published |
 | [emg-muscle-switch](https://github.com/andrew-myers-collab/emg-muscle-switch) | ✅ Published |
@@ -60,6 +62,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [erp-data-quality-scorecard](https://github.com/andrew-myers-collab/erp-data-quality-scorecard) | ✅ Published |
 | [event-relay-go](https://github.com/andrew-myers-collab/event-relay-go) | ✅ Published |
 | [family-document-vault](https://github.com/andrew-myers-collab/family-document-vault) | ✅ Published |
+| [fdm-gcode-analyzer](https://github.com/andrew-myers-collab/fdm-gcode-analyzer) | ✅ Published |
 | [file-drop-watcher](https://github.com/andrew-myers-collab/file-drop-watcher) | ✅ Published |
 | [flood-sensor-network](https://github.com/andrew-myers-collab/flood-sensor-network) | ✅ Published |
 | [foodbank-truck-estimator](https://github.com/andrew-myers-collab/foodbank-truck-estimator) | ✅ Published |
@@ -69,8 +72,10 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [gage-rr-calculator](https://github.com/andrew-myers-collab/gage-rr-calculator) | ✅ Published |
 | [gcode-safety-linter](https://github.com/andrew-myers-collab/gcode-safety-linter) | ✅ Published |
 | [generator-sizing-calculator](https://github.com/andrew-myers-collab/generator-sizing-calculator) | ✅ Published |
+| [gesture-recognition-kit](https://github.com/andrew-myers-collab/gesture-recognition-kit) | ✅ Published |
 | [gs1-toolkit-rs](https://github.com/andrew-myers-collab/gs1-toolkit-rs) | ✅ Published |
 | [gudid-record-checker](https://github.com/andrew-myers-collab/gudid-record-checker) | ✅ Published |
+| [hinge-bushing-generator](https://github.com/andrew-myers-collab/hinge-bushing-generator) | ✅ Published |
 | [hygiene-bank-inventory](https://github.com/andrew-myers-collab/hygiene-bank-inventory) | ✅ Published |
 | [industrial-maintenance-course](https://github.com/andrew-myers-collab/industrial-maintenance-course) | ✅ Published |
 | [inventory-reconciler](https://github.com/andrew-myers-collab/inventory-reconciler) | ✅ Published |
@@ -82,8 +87,10 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [loan-closet-tracker](https://github.com/andrew-myers-collab/loan-closet-tracker) | ✅ Published |
 | [machine-event-bridge](https://github.com/andrew-myers-collab/machine-event-bridge) | ✅ Published |
 | [machine-log-toolkit](https://github.com/andrew-myers-collab/machine-log-toolkit) | ✅ Published |
+| [marlin-config-diff](https://github.com/andrew-myers-collab/marlin-config-diff) | ✅ Published |
 | [master-data-matcher](https://github.com/andrew-myers-collab/master-data-matcher) | ✅ Published |
 | [mesh-radio-kits](https://github.com/andrew-myers-collab/mesh-radio-kits) | ✅ Published |
+| [morse-board](https://github.com/andrew-myers-collab/morse-board) | ✅ Published |
 | [nonprofit-policy-control](https://github.com/andrew-myers-collab/nonprofit-policy-control) | ✅ Published |
 | [oee-calculator](https://github.com/andrew-myers-collab/oee-calculator) | ✅ Published |
 | [oee-calculator-jsonata](https://github.com/andrew-myers-collab/oee-calculator-jsonata) | ✅ Published |
@@ -94,6 +101,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [parcel-ltl-decider](https://github.com/andrew-myers-collab/parcel-ltl-decider) | ✅ Published |
 | [parcel-ltl-decider-rs](https://github.com/andrew-myers-collab/parcel-ltl-decider-rs) | ✅ Published |
 | [part11-log-checker](https://github.com/andrew-myers-collab/part11-log-checker) | ✅ Published |
+| [plantar-pressure-viewer](https://github.com/andrew-myers-collab/plantar-pressure-viewer) | ✅ Published |
 | [plc-trainer-kit](https://github.com/andrew-myers-collab/plc-trainer-kit) | ✅ Published |
 | [pm-schedule-leveler](https://github.com/andrew-myers-collab/pm-schedule-leveler) | ✅ Published |
 | [print-qa-gate](https://github.com/andrew-myers-collab/print-qa-gate) | ✅ Published |
@@ -110,6 +118,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [shipping-zone-analyzer](https://github.com/andrew-myers-collab/shipping-zone-analyzer) | ✅ Published |
 | [slotting-optimizer](https://github.com/andrew-myers-collab/slotting-optimizer) | ✅ Published |
 | [smoke-alarm-alert](https://github.com/andrew-myers-collab/smoke-alarm-alert) | ✅ Published |
+| [sound-direction-haptics](https://github.com/andrew-myers-collab/sound-direction-haptics) | ✅ Published |
 | [sound-to-light-alert](https://github.com/andrew-myers-collab/sound-to-light-alert) | ✅ Published |
 | [sparkplug-decoder](https://github.com/andrew-myers-collab/sparkplug-decoder) | ✅ Published |
 | [splint-generator](https://github.com/andrew-myers-collab/splint-generator) | ✅ Published |
@@ -127,21 +136,12 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [warranty-failure-analyzer](https://github.com/andrew-myers-collab/warranty-failure-analyzer) | ✅ Published |
 | [weibull-reliability-kit](https://github.com/andrew-myers-collab/weibull-reliability-kit) | ✅ Published |
 | [wheelchair-mount-generator](https://github.com/andrew-myers-collab/wheelchair-mount-generator) | ✅ Published |
+| [wheelchair-one-hand-coupler](https://github.com/andrew-myers-collab/wheelchair-one-hand-coupler) | ✅ Published |
 | [x12-edi-validator](https://github.com/andrew-myers-collab/x12-edi-validator) | ✅ Published |
-| color-code-reader | 🔧 In progress |
-| door-force-calculator | 🔧 In progress |
-| fdm-gcode-analyzer | 🔧 In progress |
-| gesture-recognition-kit | 🔧 In progress |
-| hinge-bushing-generator | 🔧 In progress |
 | laser-melt-calculator | 🔧 In progress |
 | mark-recapture-estimator | 🔧 In progress |
-| marlin-config-diff | 🔧 In progress |
-| morse-board | 🔧 In progress |
-| plantar-pressure-viewer | 🔧 In progress |
-| sound-direction-haptics | 🔧 In progress |
 | state-machine-trainer | 🔧 In progress |
 | usability-test-kit | 🔧 In progress |
-| wheelchair-one-hand-coupler | 🔧 In progress |
 | yurt-lattice-calculator | 🔧 In progress |
 | change-impact-matrix | 📋 Queued |
 | batch-record-reviewer | 📋 Queued |

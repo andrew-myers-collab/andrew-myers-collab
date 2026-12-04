@@ -39,6 +39,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [asn-three-way-match](https://github.com/andrew-myers-collab/asn-three-way-match) | ✅ Published |
 | [asn-three-way-match-jsonata](https://github.com/andrew-myers-collab/asn-three-way-match-jsonata) | ✅ Published |
 | [audit-trail-ledger](https://github.com/andrew-myers-collab/audit-trail-ledger) | ✅ Published |
+| [bom-compare](https://github.com/andrew-myers-collab/bom-compare) | ✅ Published |
 | [braille-label-generator](https://github.com/andrew-myers-collab/braille-label-generator) | ✅ Published |
 | [calibration-due-tracker](https://github.com/andrew-myers-collab/calibration-due-tracker) | ✅ Published |
 | [calibration-due-tracker-graphql](https://github.com/andrew-myers-collab/calibration-due-tracker-graphql) | ✅ Published |
@@ -66,6 +67,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [forecast-to-po-planner](https://github.com/andrew-myers-collab/forecast-to-po-planner) | ✅ Published |
 | [forecast-to-po-planner-go](https://github.com/andrew-myers-collab/forecast-to-po-planner-go) | ✅ Published |
 | [gage-rr-calculator](https://github.com/andrew-myers-collab/gage-rr-calculator) | ✅ Published |
+| [gcode-safety-linter](https://github.com/andrew-myers-collab/gcode-safety-linter) | ✅ Published |
 | [generator-sizing-calculator](https://github.com/andrew-myers-collab/generator-sizing-calculator) | ✅ Published |
 | [gs1-toolkit-rs](https://github.com/andrew-myers-collab/gs1-toolkit-rs) | ✅ Published |
 | [gudid-record-checker](https://github.com/andrew-myers-collab/gudid-record-checker) | ✅ Published |
@@ -109,6 +111,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [slotting-optimizer](https://github.com/andrew-myers-collab/slotting-optimizer) | ✅ Published |
 | [smoke-alarm-alert](https://github.com/andrew-myers-collab/smoke-alarm-alert) | ✅ Published |
 | [sound-to-light-alert](https://github.com/andrew-myers-collab/sound-to-light-alert) | ✅ Published |
+| [sparkplug-decoder](https://github.com/andrew-myers-collab/sparkplug-decoder) | ✅ Published |
 | [splint-generator](https://github.com/andrew-myers-collab/splint-generator) | ✅ Published |
 | [stl-inspect-cpp](https://github.com/andrew-myers-collab/stl-inspect-cpp) | ✅ Published |
 | [switch-adapted-toys-guide](https://github.com/andrew-myers-collab/switch-adapted-toys-guide) | ✅ Published |
@@ -125,11 +128,9 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [weibull-reliability-kit](https://github.com/andrew-myers-collab/weibull-reliability-kit) | ✅ Published |
 | [wheelchair-mount-generator](https://github.com/andrew-myers-collab/wheelchair-mount-generator) | ✅ Published |
 | [x12-edi-validator](https://github.com/andrew-myers-collab/x12-edi-validator) | ✅ Published |
-| bom-compare | 🔧 In progress |
 | color-code-reader | 🔧 In progress |
 | door-force-calculator | 🔧 In progress |
 | fdm-gcode-analyzer | 🔧 In progress |
-| gcode-safety-linter | 🔧 In progress |
 | gesture-recognition-kit | 🔧 In progress |
 | hinge-bushing-generator | 🔧 In progress |
 | laser-melt-calculator | 🔧 In progress |
@@ -138,7 +139,6 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | morse-board | 🔧 In progress |
 | plantar-pressure-viewer | 🔧 In progress |
 | sound-direction-haptics | 🔧 In progress |
-| sparkplug-decoder | 🔧 In progress |
 | state-machine-trainer | 🔧 In progress |
 | usability-test-kit | 🔧 In progress |
 | wheelchair-one-hand-coupler | 🔧 In progress |

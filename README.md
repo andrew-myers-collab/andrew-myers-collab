@@ -41,6 +41,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [asn-three-way-match-jsonata](https://github.com/andrew-myers-collab/asn-three-way-match-jsonata) | ✅ Published |
 | [audit-trail-ledger](https://github.com/andrew-myers-collab/audit-trail-ledger) | ✅ Published |
 | [audit-trail-ledger-go](https://github.com/andrew-myers-collab/audit-trail-ledger-go) | ✅ Published |
+| [batch-record-reviewer](https://github.com/andrew-myers-collab/batch-record-reviewer) | ✅ Published |
 | [bom-compare](https://github.com/andrew-myers-collab/bom-compare) | ✅ Published |
 | [bom-compare-go](https://github.com/andrew-myers-collab/bom-compare-go) | ✅ Published |
 | [braille-label-generator](https://github.com/andrew-myers-collab/braille-label-generator) | ✅ Published |
@@ -48,6 +49,8 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [calibration-due-tracker](https://github.com/andrew-myers-collab/calibration-due-tracker) | ✅ Published |
 | [calibration-due-tracker-graphql](https://github.com/andrew-myers-collab/calibration-due-tracker-graphql) | ✅ Published |
 | [capstone-compose](https://github.com/andrew-myers-collab/capstone-compose) | ✅ Published |
+| [cartonization-engine](https://github.com/andrew-myers-collab/cartonization-engine) | ✅ Published |
+| [change-impact-matrix](https://github.com/andrew-myers-collab/change-impact-matrix) | ✅ Published |
 | [changeover-analyzer](https://github.com/andrew-myers-collab/changeover-analyzer) | ✅ Published |
 | [changeover-analyzer-rs](https://github.com/andrew-myers-collab/changeover-analyzer-rs) | ✅ Published |
 | [clinic-supply-expiry-tracker](https://github.com/andrew-myers-collab/clinic-supply-expiry-tracker) | ✅ Published |
@@ -55,6 +58,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [co-monitor](https://github.com/andrew-myers-collab/co-monitor) | ✅ Published |
 | [color-code-reader](https://github.com/andrew-myers-collab/color-code-reader) | ✅ Published |
 | [color-code-reader-js](https://github.com/andrew-myers-collab/color-code-reader-js) | ✅ Published |
+| [complaint-trend-signals](https://github.com/andrew-myers-collab/complaint-trend-signals) | ✅ Published |
 | [complaint-triage-helper](https://github.com/andrew-myers-collab/complaint-triage-helper) | ✅ Published |
 | [complaint-triage-helper-go](https://github.com/andrew-myers-collab/complaint-triage-helper-go) | ✅ Published |
 | [daily-living-aids](https://github.com/andrew-myers-collab/daily-living-aids) | ✅ Published |
@@ -63,10 +67,12 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [doc-control-linter-rs](https://github.com/andrew-myers-collab/doc-control-linter-rs) | ✅ Published |
 | [doc-vault-pipeline](https://github.com/andrew-myers-collab/doc-vault-pipeline) | ✅ Published |
 | [doc-vault-pipeline-js](https://github.com/andrew-myers-collab/doc-vault-pipeline-js) | ✅ Published |
+| [dock-appointment-scheduler](https://github.com/andrew-myers-collab/dock-appointment-scheduler) | ✅ Published |
 | [door-force-calculator](https://github.com/andrew-myers-collab/door-force-calculator) | ✅ Published |
 | [door-force-calculator-py](https://github.com/andrew-myers-collab/door-force-calculator-py) | ✅ Published |
 | [dxf-profile-auditor](https://github.com/andrew-myers-collab/dxf-profile-auditor) | ✅ Published |
 | [dxf-profile-auditor-rs](https://github.com/andrew-myers-collab/dxf-profile-auditor-rs) | ✅ Published |
+| [edi-map-doc-generator](https://github.com/andrew-myers-collab/edi-map-doc-generator) | ✅ Published |
 | [edi-mcp-server](https://github.com/andrew-myers-collab/edi-mcp-server) | ✅ Published |
 | [emg-muscle-switch](https://github.com/andrew-myers-collab/emg-muscle-switch) | ✅ Published |
 | [emg-muscle-switch-go](https://github.com/andrew-myers-collab/emg-muscle-switch-go) | ✅ Published |
@@ -122,6 +128,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [laser-melt-calculator-go](https://github.com/andrew-myers-collab/laser-melt-calculator-go) | ✅ Published |
 | [loan-closet-tracker](https://github.com/andrew-myers-collab/loan-closet-tracker) | ✅ Published |
 | [loan-closet-tracker-js](https://github.com/andrew-myers-collab/loan-closet-tracker-js) | ✅ Published |
+| [lot-genealogy-tracer](https://github.com/andrew-myers-collab/lot-genealogy-tracer) | ✅ Published |
 | [machine-event-bridge](https://github.com/andrew-myers-collab/machine-event-bridge) | ✅ Published |
 | [machine-event-bridge-py](https://github.com/andrew-myers-collab/machine-event-bridge-py) | ✅ Published |
 | [machine-log-toolkit](https://github.com/andrew-myers-collab/machine-log-toolkit) | ✅ Published |
@@ -172,10 +179,12 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [repair-cafe-guides](https://github.com/andrew-myers-collab/repair-cafe-guides) | ✅ Published |
 | [risk-file-linter](https://github.com/andrew-myers-collab/risk-file-linter) | ✅ Published |
 | [risk-file-linter-js](https://github.com/andrew-myers-collab/risk-file-linter-js) | ✅ Published |
+| [safety-stock-simulator](https://github.com/andrew-myers-collab/safety-stock-simulator) | ✅ Published |
 | [sampling-plan-calculator](https://github.com/andrew-myers-collab/sampling-plan-calculator) | ✅ Published |
 | [sampling-plan-calculator-py](https://github.com/andrew-myers-collab/sampling-plan-calculator-py) | ✅ Published |
 | [scam-message-checker](https://github.com/andrew-myers-collab/scam-message-checker) | ✅ Published |
 | [scam-message-checker-rs](https://github.com/andrew-myers-collab/scam-message-checker-rs) | ✅ Published |
+| [shelf-life-estimator](https://github.com/andrew-myers-collab/shelf-life-estimator) | ✅ Published |
 | [shipping-zone-analyzer](https://github.com/andrew-myers-collab/shipping-zone-analyzer) | ✅ Published |
 | [shipping-zone-analyzer-js](https://github.com/andrew-myers-collab/shipping-zone-analyzer-js) | ✅ Published |
 | [slotting-optimizer](https://github.com/andrew-myers-collab/slotting-optimizer) | ✅ Published |
@@ -190,6 +199,7 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [sparkplug-decoder-py](https://github.com/andrew-myers-collab/sparkplug-decoder-py) | ✅ Published |
 | [splint-generator](https://github.com/andrew-myers-collab/splint-generator) | ✅ Published |
 | [splint-generator-go](https://github.com/andrew-myers-collab/splint-generator-go) | ✅ Published |
+| [sscc-label-builder](https://github.com/andrew-myers-collab/sscc-label-builder) | ✅ Published |
 | [state-machine-trainer](https://github.com/andrew-myers-collab/state-machine-trainer) | ✅ Published |
 | [state-machine-trainer-js](https://github.com/andrew-myers-collab/state-machine-trainer-js) | ✅ Published |
 | [stl-inspect-cpp](https://github.com/andrew-myers-collab/stl-inspect-cpp) | ✅ Published |
@@ -225,11 +235,11 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [x12-edi-validator-js](https://github.com/andrew-myers-collab/x12-edi-validator-js) | ✅ Published |
 | [yurt-lattice-calculator](https://github.com/andrew-myers-collab/yurt-lattice-calculator) | ✅ Published |
 | [yurt-lattice-calculator-py](https://github.com/andrew-myers-collab/yurt-lattice-calculator-py) | ✅ Published |
-| change-impact-matrix | 📋 Queued |
-| batch-record-reviewer | 📋 Queued |
-| complaint-trend-signals | 📋 Queued |
-| shelf-life-estimator | 📋 Queued |
-| lot-genealogy-tracer | 📋 Queued |
+| returns-disposition-rules | 📋 Queued |
+| freight-invoice-auditor | 📋 Queued |
+| report-reconciler | 📋 Queued |
+| mcp-audit-proxy | 📋 Queued |
+| skill-eval-harness | 📋 Queued |
 
 ## 📫 Contact
 

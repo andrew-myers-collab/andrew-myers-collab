@@ -244,12 +244,18 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [yurt-lattice-calculator](https://github.com/andrew-myers-collab/yurt-lattice-calculator) | ✅ Published |
 | [yurt-lattice-calculator-py](https://github.com/andrew-myers-collab/yurt-lattice-calculator-py) | ✅ Published |
 | aac-board-generator | 🔧 In progress |
+| batch-record-reviewer-go | 🔧 In progress |
+| change-impact-matrix-js | 🔧 In progress |
+| complaint-trend-signals-rs | 🔧 In progress |
+| edi-map-doc-generator-js | 🔧 In progress |
+| lot-genealogy-tracer-go | 🔧 In progress |
+| shelf-life-estimator-js | 🔧 In progress |
 | storm-prep-planner | 🔧 In progress |
-| change-impact-matrix-js | 📋 Queued |
-| batch-record-reviewer-go | 📋 Queued |
-| complaint-trend-signals-rs | 📋 Queued |
-| shelf-life-estimator-js | 📋 Queued |
-| lot-genealogy-tracer-go | 📋 Queued |
+| cartonization-engine-go | 📋 Queued |
+| dock-appointment-scheduler-py | 📋 Queued |
+| safety-stock-simulator-go | 📋 Queued |
+| sscc-label-builder-rs | 📋 Queued |
+| returns-disposition-rules-js | 📋 Queued |
 
 ## 📫 Contact
 

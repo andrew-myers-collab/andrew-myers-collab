@@ -245,17 +245,22 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [yurt-lattice-calculator-py](https://github.com/andrew-myers-collab/yurt-lattice-calculator-py) | ✅ Published |
 | aac-board-generator | 🔧 In progress |
 | batch-record-reviewer-go | 🔧 In progress |
+| cartonization-engine-go | 🔧 In progress |
 | change-impact-matrix-js | 🔧 In progress |
 | complaint-trend-signals-rs | 🔧 In progress |
+| dock-appointment-scheduler-py | 🔧 In progress |
 | edi-map-doc-generator-js | 🔧 In progress |
 | lot-genealogy-tracer-go | 🔧 In progress |
+| returns-disposition-rules-js | 🔧 In progress |
+| safety-stock-simulator-go | 🔧 In progress |
 | shelf-life-estimator-js | 🔧 In progress |
+| sscc-label-builder-rs | 🔧 In progress |
 | storm-prep-planner | 🔧 In progress |
-| cartonization-engine-go | 📋 Queued |
-| dock-appointment-scheduler-py | 📋 Queued |
-| safety-stock-simulator-go | 📋 Queued |
-| sscc-label-builder-rs | 📋 Queued |
-| returns-disposition-rules-js | 📋 Queued |
+| freight-invoice-auditor-go | 📋 Queued |
+| report-reconciler-js | 📋 Queued |
+| mcp-audit-proxy-py | 📋 Queued |
+| skill-eval-harness-js | 📋 Queued |
+| sql-lineage-extractor-rs | 📋 Queued |
 
 ## 📫 Contact
 

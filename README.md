@@ -250,17 +250,22 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | complaint-trend-signals-rs | 🔧 In progress |
 | dock-appointment-scheduler-py | 🔧 In progress |
 | edi-map-doc-generator-js | 🔧 In progress |
+| freight-invoice-auditor-go | 🔧 In progress |
 | lot-genealogy-tracer-go | 🔧 In progress |
+| mcp-audit-proxy-py | 🔧 In progress |
+| report-reconciler-js | 🔧 In progress |
 | returns-disposition-rules-js | 🔧 In progress |
 | safety-stock-simulator-go | 🔧 In progress |
 | shelf-life-estimator-js | 🔧 In progress |
+| skill-eval-harness-js | 🔧 In progress |
+| sql-lineage-extractor-rs | 🔧 In progress |
 | sscc-label-builder-rs | 🔧 In progress |
 | storm-prep-planner | 🔧 In progress |
-| freight-invoice-auditor-go | 📋 Queued |
-| report-reconciler-js | 📋 Queued |
-| mcp-audit-proxy-py | 📋 Queued |
-| skill-eval-harness-js | 📋 Queued |
-| sql-lineage-extractor-rs | 📋 Queued |
+| prompt-change-control-js | 📋 Queued |
+| large-print-converter-js | 📋 Queued |
+| supplier-scorecard-builder | 📋 Queued |
+| audit-finding-tracker | 📋 Queued |
+| tolerance-stack-analyzer | 📋 Queued |
 
 ## 📫 Contact
 

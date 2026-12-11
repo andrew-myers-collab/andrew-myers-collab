@@ -244,15 +244,19 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | [yurt-lattice-calculator](https://github.com/andrew-myers-collab/yurt-lattice-calculator) | ✅ Published |
 | [yurt-lattice-calculator-py](https://github.com/andrew-myers-collab/yurt-lattice-calculator-py) | ✅ Published |
 | aac-board-generator | 🔧 In progress |
+| audit-finding-tracker | 🔧 In progress |
 | batch-record-reviewer-go | 🔧 In progress |
 | cartonization-engine-go | 🔧 In progress |
 | change-impact-matrix-js | 🔧 In progress |
 | complaint-trend-signals-rs | 🔧 In progress |
 | dock-appointment-scheduler-py | 🔧 In progress |
 | edi-map-doc-generator-js | 🔧 In progress |
+| first-article-report-builder | 🔧 In progress |
 | freight-invoice-auditor-go | 🔧 In progress |
+| large-print-converter-js | 🔧 In progress |
 | lot-genealogy-tracer-go | 🔧 In progress |
 | mcp-audit-proxy-py | 🔧 In progress |
+| prompt-change-control-js | 🔧 In progress |
 | report-reconciler-js | 🔧 In progress |
 | returns-disposition-rules-js | 🔧 In progress |
 | safety-stock-simulator-go | 🔧 In progress |
@@ -261,11 +265,13 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | sql-lineage-extractor-rs | 🔧 In progress |
 | sscc-label-builder-rs | 🔧 In progress |
 | storm-prep-planner | 🔧 In progress |
-| prompt-change-control-js | 📋 Queued |
-| large-print-converter-js | 📋 Queued |
-| supplier-scorecard-builder | 📋 Queued |
-| audit-finding-tracker | 📋 Queued |
-| tolerance-stack-analyzer | 📋 Queued |
+| supplier-scorecard-builder | 🔧 In progress |
+| tolerance-stack-analyzer | 🔧 In progress |
+| uncertainty-budget-calculator | 📋 Queued |
+| label-translation-checker | 📋 Queued |
+| pick-path-optimizer | 📋 Queued |
+| labor-standards-calculator | 📋 Queued |
+| cycle-count-variance-analyzer | 📋 Queued |
 
 ## 📫 Contact
 

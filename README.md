@@ -249,13 +249,17 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | cartonization-engine-go | 🔧 In progress |
 | change-impact-matrix-js | 🔧 In progress |
 | complaint-trend-signals-rs | 🔧 In progress |
+| cycle-count-variance-analyzer | 🔧 In progress |
 | dock-appointment-scheduler-py | 🔧 In progress |
 | edi-map-doc-generator-js | 🔧 In progress |
 | first-article-report-builder | 🔧 In progress |
 | freight-invoice-auditor-go | 🔧 In progress |
+| label-translation-checker | 🔧 In progress |
+| labor-standards-calculator | 🔧 In progress |
 | large-print-converter-js | 🔧 In progress |
 | lot-genealogy-tracer-go | 🔧 In progress |
 | mcp-audit-proxy-py | 🔧 In progress |
+| pick-path-optimizer | 🔧 In progress |
 | prompt-change-control-js | 🔧 In progress |
 | report-reconciler-js | 🔧 In progress |
 | returns-disposition-rules-js | 🔧 In progress |
@@ -267,11 +271,12 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | storm-prep-planner | 🔧 In progress |
 | supplier-scorecard-builder | 🔧 In progress |
 | tolerance-stack-analyzer | 🔧 In progress |
-| uncertainty-budget-calculator | 📋 Queued |
-| label-translation-checker | 📋 Queued |
-| pick-path-optimizer | 📋 Queued |
-| labor-standards-calculator | 📋 Queued |
-| cycle-count-variance-analyzer | 📋 Queued |
+| uncertainty-budget-calculator | 🔧 In progress |
+| fefo-allocator | 📋 Queued |
+| trailer-load-planner | 📋 Queued |
+| kit-shortage-analyzer | 📋 Queued |
+| demand-forecast-benchmark | 📋 Queued |
+| edi-ack-reconciler | 📋 Queued |
 
 ## 📫 Contact
 

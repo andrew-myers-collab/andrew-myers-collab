@@ -250,10 +250,14 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | change-impact-matrix-js | 🔧 In progress |
 | complaint-trend-signals-rs | 🔧 In progress |
 | cycle-count-variance-analyzer | 🔧 In progress |
+| demand-forecast-benchmark | 🔧 In progress |
 | dock-appointment-scheduler-py | 🔧 In progress |
+| edi-ack-reconciler | 🔧 In progress |
 | edi-map-doc-generator-js | 🔧 In progress |
+| fefo-allocator | 🔧 In progress |
 | first-article-report-builder | 🔧 In progress |
 | freight-invoice-auditor-go | 🔧 In progress |
+| kit-shortage-analyzer | 🔧 In progress |
 | label-translation-checker | 🔧 In progress |
 | labor-standards-calculator | 🔧 In progress |
 | large-print-converter-js | 🔧 In progress |
@@ -271,12 +275,13 @@ New repositories will come out over time. Some projects are old. Some are ugly. 
 | storm-prep-planner | 🔧 In progress |
 | supplier-scorecard-builder | 🔧 In progress |
 | tolerance-stack-analyzer | 🔧 In progress |
+| trailer-load-planner | 🔧 In progress |
 | uncertainty-budget-calculator | 🔧 In progress |
-| fefo-allocator | 📋 Queued |
-| trailer-load-planner | 📋 Queued |
-| kit-shortage-analyzer | 📋 Queued |
-| demand-forecast-benchmark | 📋 Queued |
-| edi-ack-reconciler | 📋 Queued |
+| routing-guide-checker | 📋 Queued |
+| job-run-ledger | 📋 Queued |
+| mcp-tool-contract-tester | 📋 Queued |
+| retrieval-chunk-evaluator | 📋 Queued |
+| pii-redaction-scanner | 📋 Queued |
 
 ## 📫 Contact
 
